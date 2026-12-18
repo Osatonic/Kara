@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kara\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "About"
+msgstr "About"
+
+msgid "Components"
+msgstr "Components"
+
+msgid "Kara repository"
+msgstr "Kara repository"
+
+msgid "GNOME Shell Quick Settings and Adwaita."
+msgstr "GNOME Shell Quick Settings and Adwaita."
+
+msgid "License"
+msgstr "License"
+
+msgid "Open"
+msgstr "Open"
+
+msgid "Behavior"
+msgstr "Behavior"
+
+msgid "Show in Kara"
+msgstr "Show in Kara"
+
+msgid "Turn off a component to hide it only in Kara."
+msgstr "Turn off a component to hide it only in Kara."
+
+msgid "Wi-Fi and networks"
+msgstr "Wi-Fi and networks"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Power mode"
+msgstr "Power mode"
+
+msgid "Output volume"
+msgstr "Output volume"
+
+msgid "Input volume"
+msgstr "Input volume"
+
+msgid "Brightness"
+msgstr "Brightness"
+
+msgid "Airplane mode"
+msgstr "Airplane mode"
+
+msgid "Dark style"
+msgstr "Dark style"
+
+msgid "Do not disturb"
+msgstr "Do not disturb"
+
+msgid "Auto-rotate"
+msgstr "Auto-rotate"
+
+msgid "Night Light"
+msgstr "Night Light"
+
+msgid "Background apps"
+msgstr "Background apps"
+
+msgid "Keyboard brightness"
+msgstr "Keyboard brightness"
+
+msgid "Screenshot"
+msgstr "Screenshot"
+
+msgid "Power menu"
+msgstr "Power menu"
+
+msgid "Color picker"
+msgstr "Color picker"
+
+msgid "Pick a color"
+msgstr "Pick a color"
+
+msgid "Open on click"
+msgstr "Open on click"
+
+msgid "Open on hover"
+msgstr "Open on hover"
+
+msgid "Close when pointer leaves"
+msgstr "Close when pointer leaves"
+
+msgid "Battery percentage"
+msgstr "Battery percentage"
+
+msgid "Panel opening method"
+msgstr "Panel opening method"
+
+msgid "Click"
+msgstr "Click"
+
+msgid "Hover"
+msgstr "Hover"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Lock Screen"
+msgstr "Lock Screen"
+
+msgid "Appearance"
+msgstr "Appearance"
+
+msgid "Quick Settings corners"
+msgstr "Quick Settings corners"
+
+msgid "Context menu corners"
+msgstr "Context menu corners"
+
+msgid "Inner radius"
+msgstr "Inner radius"
+
+msgid "Concave radius"
+msgstr "Concave radius"
+
+msgid "Display corners"
+msgstr "Display corners"
+
+msgid "Show upper corners"
+msgstr "Show upper corners"
+
+msgid "Show lower corners"
+msgstr "Show lower corners"
+
+msgid "Shared corners"
+msgstr "Shared corners"
+
+msgid "Top bar hover highlight"
+msgstr "Top bar hover highlight"
+
+msgid "Screen corner rounding"
+msgstr "Screen corner rounding"
+
+msgid "No rounding"
+msgstr "No rounding"
+
+msgid "Top only"
+msgstr "Top only"
+
+msgid "Bottom only"
+msgstr "Bottom only"
+
+msgid "Top and bottom"
+msgstr "Top and bottom"
+
+msgid "Sliders"
+msgstr "Sliders"
+
+msgid "Quick Settings"
+msgstr "Quick Settings"
+
+msgid "System actions"
+msgstr "System actions"
+
+#: prefs.js
+msgid "Shell surfaces"
+msgstr "Shell surfaces"
+
+#: prefs.js
+msgid "Turn off a surface to use the standard GNOME appearance and behavior."
+msgstr "Turn off a surface to use the standard GNOME appearance and behavior."
+
+#: prefs.js
+msgid "Date menu and calendar"
+msgstr "Date menu and calendar"
+
+#: prefs.js
+msgid "Notification banners"
+msgstr "Notification banners"
+
+#: prefs.js
+msgid "Volume and brightness indicators"
+msgstr "Volume and brightness indicators"
+
+msgid "Black Overview background"
+msgstr "Black Overview background"
+
+msgid "Desktop application dock"
+msgstr "Desktop application dock"
+
+msgid "Kara Dock"
+msgstr "Kara Dock"
+
+msgid "Dock icon size"
+msgstr "Dock icon size"
+
+msgid "Show the All Apps button"
+msgstr "Show the All Apps button"

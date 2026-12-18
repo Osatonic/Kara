@@ -1,0 +1,13 @@
+{
+  "uuid": "kara@local",
+  "name": "Kara",
+  "description": "Customize Quick Settings, the top bar, dock, notifications and screen corners on GNOME Shell 51.",
+  "shell-version": [
+    "51"
+  ],
+  "version": 74,
+  "version-name": "0.1.73",
+  "url": "https://github.com/Osatonic/Kara",
+  "settings-schema": "org.gnome.shell.extensions.kara",
+  "gettext-domain": "kara"
+}

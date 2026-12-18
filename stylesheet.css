@@ -1,0 +1,420 @@
+.kara-pointer.popup-menu {
+    -arrow-rise: 0;
+    -arrow-border-width: 0;
+    -arrow-base: 0;
+    -arrow-background-color: transparent;
+    background-image: none;
+    background-color: transparent;
+    box-shadow: none;
+}
+.kara-root .kara-content.quick-settings {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 9px 15px 22px;
+}
+.kara-root .kara-content.kara-compact {
+    padding: 5px 11px 18px;
+}
+.kara-root .kara-content.kara-compact .quick-settings-grid {
+    spacing-columns: 8px;
+    spacing-rows: 8px;
+}
+#panel.kara-topbar .panel-button,
+#panel.kara-topbar StButton,
+#panel.kara-topbar .panel-button.clock-display .clock,
+.kara-reopen {
+    transition-duration: 0ms;
+}
+#panel.kara-topbar .panel-button:hover,
+#panel.kara-topbar .panel-button:focus,
+#panel.kara-topbar .panel-button:active,
+#panel.kara-topbar .panel-button:checked,
+#panel.kara-topbar .panel-button:active:hover,
+#panel.kara-topbar .panel-button:checked:hover,
+#panel.kara-topbar StButton:hover,
+#panel.kara-topbar StButton:focus,
+#panel.kara-topbar StButton:active,
+#panel.kara-topbar StButton:checked,
+#panel.kara-topbar .panel-button.clock-display:hover .clock,
+#panel.kara-topbar .panel-button.clock-display:focus .clock,
+#panel.kara-topbar .panel-button.clock-display:active .clock,
+#panel.kara-topbar .panel-button.clock-display:checked .clock,
+#panel.kara-topbar .panel-button.clock-display:active .clock:hover,
+#panel.kara-topbar .panel-button.clock-display:checked .clock:hover,
+.kara-reopen,
+.kara-reopen:hover,
+.kara-reopen:active,
+.kara-reopen:focus {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+}
+#panel.kara-topbar.kara-topbar-hover .kara-topbar-hit:kara-pointer-hover,
+.kara-reopen.kara-topbar-hit:kara-pointer-hover {
+    background-color: #1c1c1e;
+}
+#panel.kara-topbar.kara-topbar-hover .panel-button.kara-topbar-hit:kara-pointer-hover,
+#panel.kara-topbar.kara-topbar-hover .panel-button.clock-display.kara-topbar-hit:kara-pointer-hover .clock {
+    background-color: transparent;
+    box-shadow: inset 0 0 0 100px #1c1c1e;
+}
+.kara-reopen {
+    border-radius: 9px;
+}
+.kara-trigger.kara-compact {
+    -minimum-hpadding: 5px;
+    -natural-hpadding: 8px;
+}
+.kara-root .kara-content.quick-settings,
+.kara-root .quick-toggle-menu {
+    color: #f4f4f5;
+}
+.kara-root .quick-toggle-menu,
+.kara-root .quick-toggle-menu:insensitive,
+.kara-root .popup-sub-menu {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+.kara-root .quick-toggle-menu.kara-submenu,
+.kara-root .quick-toggle-menu.kara-submenu:insensitive {
+    background-color: #1c1c1e;
+}
+.kara-root .quick-toggle-menu .header .icon,
+.kara-root .quick-toggle-menu .header .icon.active {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+}
+.kara-root .quick-toggle-menu.kara-toggle-header .header .icon {
+    color: #ffffff;
+}
+.kara-root .kara-content .quick-settings-grid,
+.kara-root .kara-content .quick-slider,
+.kara-root .kara-content .slider-bin,
+.kara-root .kara-content .slider-bin:focus {
+    background-color: transparent;
+}
+.kara-root .kara-content .slider.kara-slider {
+    -barlevel-height: 8px;
+    -slider-handle-radius: 0px;
+}
+.kara-root .kara-content .quick-toggle.kara-inactive,
+.kara-root .kara-content .icon-button.kara-inactive,
+.kara-root .quick-toggle-menu .icon-button.kara-inactive,
+.kara-root .quick-toggle-menu .button.kara-inactive {
+    background-color: #1c1c1e;
+    color: #f4f4f5;
+}
+.kara-indicator-menu .popup-menu-item:checked {
+    background-color: #000000;
+    background-image: none;
+}
+.kara-indicator-menu .popup-menu-item:selected,
+.kara-indicator-menu .popup-menu-item:focus {
+    outline-width: 0;
+    box-shadow: none;
+    background-color: transparent;
+}
+.kara-root .quick-toggle-menu .popup-menu-item {
+    transition-duration: 0ms;
+}
+.kara-root .quick-toggle-menu .popup-menu-item:selected,
+.kara-root .quick-toggle-menu .popup-menu-item:focus {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+    outline-width: 0;
+}
+.kara-root .kara-content .kara-split .quick-toggle-separator {
+    width: 0;
+    background-color: transparent;
+}
+.kara-root .kara-content .kara-split .quick-toggle:hover,
+.kara-root .kara-content .kara-split .quick-toggle-menu-button:hover {
+    background-image: none;
+}
+
+.kara-desktop-menu.popup-menu,
+.kara-indicator-menu.popup-menu {
+    -arrow-background-color: transparent;
+    -arrow-border-width: 0;
+    -arrow-rise: 0;
+    -arrow-base: 0;
+    color: #f4f4f5;
+}
+.kara-desktop-menu .popup-menu-content,
+.kara-indicator-menu .popup-menu-content {
+    padding: 10px 12px;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    color: #f4f4f5;
+}
+.kara-desktop-menu .popup-menu-item,
+.kara-indicator-menu .popup-menu-item {
+    transition-duration: 0ms;
+    border-radius: 12px;
+}
+
+.kara-indicator-menu .popup-sub-menu {
+    background-color: #000000;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+.kara-date-menu .datemenu-popover {
+    background-color: transparent;
+    box-shadow: none;
+}
+.kara-date-menu #calendarArea .calendar,
+.kara-date-menu #calendarArea .events-button,
+.kara-date-menu #calendarArea .world-clocks-button,
+.kara-date-menu #calendarArea .weather-button,
+.kara-date-menu #calendarArea .message,
+.kara-date-menu #calendarArea StButton {
+    background-color: #1c1c1e;
+}
+.kara-date-menu #calendarArea .datemenu-today-button,
+.kara-date-menu #calendarArea .calendar-day {
+    background-color: transparent;
+}
+.kara-date-menu #calendarArea .calendar-day {
+    border: 1px solid transparent;
+}
+#overviewGroup.kara-overview-background,
+#panel.kara-overview:overview {
+    background-color: #000000;
+    background-image: none;
+    box-shadow: none;
+    transition-duration: 0ms;
+}
+#overviewGroup.kara-overview-background .search-entry,
+#overviewGroup.kara-overview-background .search-section-content,
+#overviewGroup.kara-overview-background .system-action-icon,
+#overviewGroup.kara-overview-background .workspace-thumbnails .workspace-thumbnail,
+#overviewGroup.kara-overview-background .app-folder,
+#overviewGroup.kara-overview-background .app-folder-dialog,
+#overviewGroup.kara-overview-background .app-folder-dialog .folder-name-entry,
+#overviewGroup.kara-overview-background .app-folder-dialog .folder-name-container .icon-button,
+#overviewGroup.kara-overview-background .page-navigation-arrow {
+    background-color: #1c1c1e;
+    background-image: none;
+}
+#overviewGroup.kara-overview-background .apps-scroll-view .overview-tile:hover,
+#overviewGroup.kara-overview-background .apps-scroll-view .overview-tile:focus,
+#overviewGroup.kara-overview-background .apps-scroll-view .overview-tile:active,
+#overviewGroup.kara-overview-background .apps-scroll-view .overview-tile:highlighted,
+#overviewGroup.kara-overview-background #searchResults .grid-search-result:hover,
+#overviewGroup.kara-overview-background #searchResults .grid-search-result:focus,
+#overviewGroup.kara-overview-background #searchResults .list-search-result:hover,
+#overviewGroup.kara-overview-background #searchResults .list-search-result:focus,
+#overviewGroup.kara-overview-background #searchResults .search-provider-icon:hover,
+#overviewGroup.kara-overview-background #searchResults .search-provider-icon:focus {
+    background-color: #1c1c1e;
+    background-image: none;
+}
+#overviewGroup.kara-overview-background .apps-scroll-view .overview-tile:drop,
+#overviewGroup.kara-overview-background .app-folder:drop {
+    background-color: st-transparentize(-st-accent-color, 0.8);
+}
+
+#notification-container.kara-notification .notification-banner,
+.osd-window.kara-level-osd {
+    margin: 0;
+    color: #f4f4f5;
+    background-color: transparent;
+    background-image: none;
+    border-color: transparent;
+    box-shadow: none;
+}
+#notification-container.kara-notification .notification-banner {
+    padding: 12px 18px 16px;
+}
+#notification-container.kara-notification .notification-banner .message-header,
+#notification-container.kara-notification .notification-banner .message-box {
+    padding: 0;
+    spacing: 10px;
+}
+#notification-container.kara-notification .notification-banner .message-box {
+    margin-top: 6px;
+}
+#notification-container.kara-notification .notification-banner .message-icon {
+    margin: 0;
+}
+#notification-container.kara-notification .notification-banner .message-content {
+    spacing: 4px;
+}
+#notification-container.kara-notification .notification-banner .message-expand-button,
+#notification-container.kara-notification .notification-banner .notification-button {
+    background-color: #1c1c1e;
+}
+.osd-window.kara-level-osd {
+    padding: 14px 20px;
+    spacing: 14px;
+}
+.osd-window.kara-level-osd StIcon {
+    icon-size: 32px;
+}
+.osd-window.kara-level-osd .level {
+    width: 160px;
+    margin: 0;
+    -barlevel-height: 8px;
+    -barlevel-background-color: #1c1c1e;
+}
+.osd-window.kara-level-osd.kara-level-osd-side {
+    padding: 20px 14px;
+}
+.osd-window.kara-level-osd-side .kara-osd-vertical-track {
+    width: 8px;
+    height: 160px;
+}
+.osd-window.kara-level-osd-side .kara-osd-vertical-track .level {
+    height: 8px;
+}
+
+
+.kara-root .kara-content .quick-toggle.kara-inactive:hover,
+.kara-root .kara-content .icon-button.kara-inactive:hover,
+.kara-root .quick-toggle-menu .icon-button.kara-inactive:hover,
+.kara-root .quick-toggle-menu .button.kara-inactive:hover,
+.kara-root .quick-toggle-menu .popup-menu-item:hover,
+.kara-indicator-menu .popup-menu-item:hover,
+.kara-desktop-menu .popup-menu-item:hover,
+.kara-date-menu #calendarArea StButton:hover,
+.kara-date-menu #calendarArea .message:hover,
+#notification-container.kara-notification .notification-banner .message-expand-button:hover,
+#notification-container.kara-notification .notification-banner .notification-button:hover {
+    background-image: none;
+    background-color: #242426;
+}
+
+.kara-root.kara-keyboard-navigation .kara-content .quick-toggle.kara-inactive:focus,
+.kara-root.kara-keyboard-navigation .kara-content .icon-button.kara-inactive:focus,
+.kara-root.kara-keyboard-navigation .quick-toggle-menu .icon-button.kara-inactive:focus,
+.kara-root.kara-keyboard-navigation .quick-toggle-menu .button.kara-inactive:focus,
+.kara-root.kara-keyboard-navigation .quick-toggle-menu .popup-menu-item:focus,
+.kara-indicator-menu.kara-keyboard-navigation .popup-menu-item:focus,
+.kara-desktop-menu .popup-menu-item:focus,
+.kara-date-menu.kara-keyboard-navigation #calendarArea StButton:focus,
+.kara-date-menu.kara-keyboard-navigation #calendarArea .message:focus,
+#notification-container.kara-notification .notification-banner .message-expand-button:focus,
+#notification-container.kara-notification .notification-banner .notification-button:focus {
+    background-image: none;
+    background-color: #303033;
+}
+
+.kara-root .kara-content .quick-toggle.kara-inactive:active,
+.kara-root .kara-content .icon-button.kara-inactive:active,
+.kara-root .quick-toggle-menu .icon-button.kara-inactive:active,
+.kara-root .quick-toggle-menu .button.kara-inactive:active,
+.kara-root .quick-toggle-menu .popup-menu-item:active,
+.kara-indicator-menu .popup-menu-item:active,
+.kara-desktop-menu .popup-menu-item:active,
+.kara-date-menu #calendarArea StButton:active,
+.kara-date-menu #calendarArea .message:active,
+#notification-container.kara-notification .notification-banner .message-expand-button:active,
+#notification-container.kara-notification .notification-banner .notification-button:active {
+    background-image: none;
+    background-color: #3a3a3d;
+}
+
+/* Calendar headings sit directly on the calendar card. */
+.kara-date-menu #calendarArea .calendar .calendar-month-label,
+.kara-date-menu #calendarArea .calendar .calendar-day-heading {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+}
+
+#dash.kara-dock {
+    margin: 0;
+    padding: 8px 0;
+    spacing: 4px;
+    color: #f4f4f5;
+}
+#dash.kara-dock .dash-background {
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+}
+#dash.kara-dock .dash-separator {
+    width: 0;
+    margin: 0;
+    background-color: transparent;
+    background-image: none;
+}
+.kara-dock-app-panel {
+    background-color: #000000;
+}
+.kara-dock-app-drawer {
+    padding: 8px;
+    background-color: transparent;
+}
+.kara-dock-app {
+    width: 74px;
+    height: 68px;
+    padding: 4px;
+    border-radius: 12px;
+    color: #f4f4f5;
+    background-color: transparent;
+    transition-duration: 0ms;
+}
+.kara-dock-app:kara-pointer-hover {
+    background-color: #242426;
+}
+.kara-dock-app:focus {
+    background-color: #303033;
+}
+.kara-dock-app:active {
+    background-color: #3a3a3d;
+}
+
+#dash.kara-dock .dash-item-container .overview-tile,
+#dash.kara-dock .dash-item-container .show-apps {
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    background-image: none;
+}
+#dash.kara-dock .app-grid-running-dot {
+    offset-y: 0;
+}
+
+#dash.kara-dock .dash-item-container .overview-tile .overview-icon,
+#dash.kara-dock .dash-item-container .show-apps .overview-icon {
+    color: #f4f4f5;
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 6px;
+    transition-duration: 0ms;
+}
+#dash.kara-dock .dash-item-container .overview-tile:hover .overview-icon,
+#dash.kara-dock .dash-item-container .show-apps:hover .overview-icon {
+    background-color: #242426;
+}
+#dash.kara-dock .dash-item-container .overview-tile:focus .overview-icon,
+#dash.kara-dock .dash-item-container .show-apps:focus .overview-icon {
+    background-color: #303033;
+}
+#dash.kara-dock .dash-item-container .overview-tile:active .overview-icon,
+#dash.kara-dock .dash-item-container .show-apps:active .overview-icon {
+    background-color: #3a3a3d;
+}
+
+.dash-label.kara-dock-label {
+    color: #f4f4f5;
+    background-color: #1c1c1e;
+    border-radius: 12px;
+}
+
+.kara-picker-code {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+}

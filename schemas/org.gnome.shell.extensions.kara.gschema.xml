@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.kara.settings">
+    <key name="appearance-mode" type="s">
+      <default>'black'</default>
+      <choices>
+        <choice value="black"/>
+        <choice value="glass"/>
+        <choice value="system"/>
+      </choices>
+    </key>
+    <key name="background-color" type="s">
+      <default>'#000000'</default>
+    </key>
+    <key name="background-opacity" type="d">
+      <default>0.84</default>
+      <range min="0.25" max="1.0"/>
+    </key>
+    <key name="blur-enabled" type="b">
+      <default>false</default>
+    </key>
+    <key name="blur-strength" type="d">
+      <default>28.0</default>
+      <range min="0.0" max="64.0"/>
+    </key>
+    <key name="expanded-width" type="i">
+      <default>360</default>
+      <range min="300" max="700"/>
+    </key>
+    <key name="inner-radius" type="i">
+      <default>32</default>
+      <range min="0" max="64"/>
+    </key>
+    <key name="outer-radius" type="i">
+      <default>22</default>
+      <range min="0" max="40"/>
+    </key>
+    <!-- Legacy input for migration to inner-radius. -->
+    <key name="context-inner-radius" type="i">
+      <default>32</default>
+      <range min="0" max="64"/>
+    </key>
+    <!-- Kept for compatibility with saved preferences from earlier versions. -->
+    <key name="context-outer-radius" type="i">
+      <default>22</default>
+      <range min="0" max="64"/>
+    </key>
+    <key name="display-top-corners" type="b">
+      <default>true</default>
+    </key>
+    <key name="display-bottom-corners" type="b">
+      <default>true</default>
+    </key>
+    <key name="display-fullscreen-corners" type="b">
+      <default>true</default>
+    </key>
+    <key name="fullscreen-corner-exceptions" type="as">
+      <default>[]</default>
+    </key>
+    <!-- The display now uses outer-radius for both edges. -->
+    <key name="display-top-radius" type="i">
+      <default>22</default>
+      <range min="0" max="64"/>
+    </key>
+    <key name="display-bottom-radius" type="i">
+      <default>22</default>
+      <range min="0" max="64"/>
+    </key>
+    <key name="compact-mode" type="b">
+      <default>false</default>
+    </key>
+    <key name="animation-enabled" type="b">
+      <default>true</default>
+    </key>
+    <key name="spring-stiffness" type="d">
+      <default>140.0</default>
+      <range min="25.0" max="600.0"/>
+    </key>
+    <key name="spring-damping" type="d">
+      <default>22.0</default>
+      <range min="4.0" max="90.0"/>
+    </key>
+    <key name="spring-mass" type="d">
+      <default>1.0</default>
+      <range min="0.25" max="4.0"/>
+    </key>
+    <key name="animation-speed" type="d">
+      <default>1.0</default>
+      <range min="0.25" max="3.0"/>
+    </key>
+    <key name="animation-overshoot" type="d">
+      <default>0.06</default>
+      <range min="0.0" max="0.18"/>
+    </key>
+    <key name="content-animation" type="b">
+      <default>true</default>
+    </key>
+    <key name="panel-opening-method" type="s">
+      <default>'click'</default>
+      <choices>
+        <choice value="click"/>
+        <choice value="hover"/>
+      </choices>
+    </key>
+    <key name="activation-mode" type="s">
+      <default>'click'</default>
+      <choices>
+        <choice value="click"/>
+        <choice value="hover"/>
+      </choices>
+      <aliases>
+        <alias value="both" target="click"/>
+      </aliases>
+    </key>
+    <key name="open-on-click" type="b">
+      <default>true</default>
+    </key>
+    <key name="open-on-hover" type="b">
+      <default>false</default>
+    </key>
+    <key name="hidden-components" type="as">
+      <default>[]</default>
+    </key>
+    <key name="available-components" type="a(ss)">
+      <default>[]</default>
+    </key>
+    <key name="available-component-groups" type="a{ss}">
+      <default>{}</default>
+    </key>
+    <key name="close-on-pointer-leave" type="b">
+      <default>true</default>
+    </key>
+    <key name="color-picker-enabled" type="b">
+      <default>false</default>
+    </key>
+    <key name="hover-open-delay" type="i">
+      <default>150</default>
+      <range min="0" max="1500"/>
+    </key>
+    <key name="hover-close-delay" type="i">
+      <default>300</default>
+      <range min="0" max="2000"/>
+    </key>
+    <key name="close-on-outside-click" type="b">
+      <default>true</default>
+    </key>
+    <key name="topbar-hover" type="b">
+      <default>true</default>
+    </key>
+    <!-- Legacy preference retained for rollback to older releases. -->
+    <key name="topbar-press-animation" type="b">
+      <default>true</default>
+    </key>
+    <key name="close-on-escape" type="b">
+      <default>true</default>
+    </key>
+    <key name="fullscreen-behavior" type="s">
+      <default>'hide'</default>
+      <choices>
+        <choice value="hide"/>
+        <choice value="show"/>
+      </choices>
+    </key>
+    <key name="overview-behavior" type="s">
+      <default>'show'</default>
+      <choices>
+        <choice value="show"/>
+        <choice value="stock"/>
+      </choices>
+    </key>
+    <key name="debug-mode" type="b">
+      <default>false</default>
+    </key>
+  </schema>
+  <schema id="org.gnome.shell.extensions.kara" path="/org/gnome/shell/extensions/kara/"
+      extends="org.gnome.shell.extensions.kara.settings">
+    <key name="style-date-menu" type="b">
+      <default>true</default>
+    </key>
+    <key name="style-notification-banners" type="b">
+      <default>true</default>
+    </key>
+    <key name="style-overview-background" type="b">
+      <default>true</default>
+    </key>
+    <key name="disable-application-grid" type="b">
+      <default>false</default>
+    </key>
+    <key name="desktop-dock-enabled" type="b">
+      <default>true</default>
+    </key>
+    <key name="dock-icon-size" type="i">
+      <range min="24" max="64"/>
+      <default>48</default>
+    </key>
+    <key name="dock-show-applications" type="b">
+      <default>true</default>
+    </key>
+    <key name="dock-show-app-labels" type="b">
+      <default>false</default>
+    </key>
+    <key name="dock-smart-hide" type="b">
+      <default>true</default>
+    </key>
+    <key name="dock-app-drawer" type="b">
+      <default>true</default>
+    </key>
+    <key name="style-level-osd" type="b">
+      <default>true</default>
+    </key>
+    <key name="level-osd-edge" type="s">
+      <choices>
+        <choice value="bottom"/>
+        <choice value="left"/>
+        <choice value="right"/>
+      </choices>
+      <default>'bottom'</default>
+    </key>
+    <key name="legacy-settings-imported" type="b">
+      <default>false</default>
+    </key>
+  </schema>
+  <schema id="org.gnome.shell.extensions.kara.legacy" path="/org/gnome/shell/extensions/edge-island/"
+      extends="org.gnome.shell.extensions.kara.settings"/>
+</schemalist>

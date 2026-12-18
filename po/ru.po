@@ -1,0 +1,252 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kara\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "About"
+msgstr "О расширении"
+
+msgid "Components"
+msgstr "Компоненты"
+
+msgid "Kara repository"
+msgstr "Репозиторий Kara"
+
+msgid "GNOME Shell Quick Settings and Adwaita."
+msgstr "Системное меню GNOME Shell и Adwaita."
+
+msgid "License"
+msgstr "Лицензия"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Behavior"
+msgstr "Поведение"
+
+msgid "Show in Kara"
+msgstr "Показывать в Kara"
+
+msgid "Turn off a component to hide it only in Kara."
+msgstr "Выключите переключатель, чтобы скрыть компонент только в Kara."
+
+msgid "Wi-Fi and networks"
+msgstr "Wi-Fi и сети"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Power mode"
+msgstr "Режим питания"
+
+msgid "Output volume"
+msgstr "Громкость вывода"
+
+msgid "Input volume"
+msgstr "Громкость ввода"
+
+msgid "Brightness"
+msgstr "Яркость"
+
+msgid "Airplane mode"
+msgstr "Режим полёта"
+
+msgid "Dark style"
+msgstr "Тёмный стиль"
+
+msgid "Do not disturb"
+msgstr "Не беспокоить"
+
+msgid "Auto-rotate"
+msgstr "Автоповорот"
+
+msgid "Night Light"
+msgstr "Ночной свет"
+
+msgid "Background apps"
+msgstr "Фоновые приложения"
+
+msgid "Keyboard brightness"
+msgstr "Яркость клавиатуры"
+
+msgid "Screenshot"
+msgstr "Снимок экрана"
+
+msgid "Power menu"
+msgstr "Меню питания"
+
+msgid "Color picker"
+msgstr "Пипетка"
+
+msgid "Pick a color"
+msgstr "Выбрать цвет"
+
+msgid "Open on click"
+msgstr "Открывать нажатием"
+
+msgid "Open on hover"
+msgstr "Открывать наведением"
+
+msgid "Close when pointer leaves"
+msgstr "Закрывать при уходе курсора"
+
+msgid "Battery percentage"
+msgstr "Процент заряда"
+
+msgid "Panel opening method"
+msgstr "Способ открытия панели"
+
+msgid "Click"
+msgstr "Нажатием"
+
+msgid "Hover"
+msgstr "Наведением"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Lock Screen"
+msgstr "Блокировка экрана"
+
+msgid "Appearance"
+msgstr "Оформление"
+
+msgid "Quick Settings corners"
+msgstr "Углы быстрых настроек"
+
+msgid "Context menu corners"
+msgstr "Углы контекстных меню"
+
+msgid "Inner radius"
+msgstr "Внутренний радиус"
+
+msgid "Concave radius"
+msgstr "Вогнутый радиус"
+
+msgid "Display corners"
+msgstr "Углы экрана"
+
+msgid "Show upper corners"
+msgstr "Показывать верхние углы"
+
+msgid "Show lower corners"
+msgstr "Показывать нижние углы"
+
+msgid "Shared corners"
+msgstr "Общие углы"
+
+msgid "Top bar hover highlight"
+msgstr "Подсветка верхней панели при наведении"
+
+msgid "Screen corner rounding"
+msgstr "Скругление углов экрана"
+
+msgid "No rounding"
+msgstr "Без скругления"
+
+msgid "Top only"
+msgstr "Только верхние"
+
+msgid "Bottom only"
+msgstr "Только нижние"
+
+msgid "Top and bottom"
+msgstr "Верхние и нижние"
+
+msgid "Sliders"
+msgstr "Ползунки"
+
+msgid "Quick Settings"
+msgstr "Быстрые настройки"
+
+msgid "System actions"
+msgstr "Системные действия"
+
+#: prefs.js
+msgid "Shell surfaces"
+msgstr "Элементы GNOME Shell"
+
+#: prefs.js
+msgid "Turn off a surface to use the standard GNOME appearance and behavior."
+msgstr "Выключите переключатель, чтобы вернуть стандартный вид и поведение GNOME."
+
+#: prefs.js
+msgid "Date menu and calendar"
+msgstr "Меню даты и календарь"
+
+#: prefs.js
+msgid "Notification banners"
+msgstr "Баннеры уведомлений"
+
+#: prefs.js
+msgid "Volume and brightness indicators"
+msgstr "Индикаторы громкости и яркости"
+
+msgid "Black Overview background"
+msgstr "Чёрный фон обзора"
+
+msgid "Desktop application dock"
+msgstr "Док приложений на рабочем столе"
+
+msgid "Kara Dock"
+msgstr "Док Kara"
+
+msgid "Dock icon size"
+msgstr "Размер значков дока"
+
+msgid "Show the All Apps button"
+msgstr "Показывать кнопку «Все приложения»"
+
+msgid "Show app names on hover"
+msgstr "Показывать названия приложений при наведении"
+
+msgid "Volume and brightness indicator position"
+msgstr "Положение индикатора громкости и яркости"
+
+msgid "Bottom"
+msgstr "Снизу"
+
+msgid "Left"
+msgstr "Слева"
+
+msgid "Right"
+msgstr "Справа"
+
+msgid "Smart hide"
+msgstr "Умное скрытие"
+
+msgid "When off, reveal the desktop dock only at the bottom edge."
+msgstr "Если выключено, док на рабочем столе появляется только при наведении на нижнюю кромку."
+
+msgid "Round fullscreen and maximized windows"
+msgstr "Скруглять полноэкранные и развёрнутые окна"
+
+msgid "Match screen corners in fullscreen and in Overview previews. Recognized games and video players are excluded."
+msgstr "Использовать углы экрана в полноэкранном режиме и миниатюрах обзора. Распознанные игры и видеоплееры исключены."
+
+msgid "Window exceptions: app IDs separated by commas"
+msgstr "Исключения: ID приложений через запятую"
+
+msgid "Disable the application grid"
+msgstr "Отключить сетку приложений"
+
+msgid "Keep the Overview window picker and search available."
+msgstr "Обзор окон и поиск остаются доступны."
+
+msgid "All Applications"
+msgstr "Все приложения"
+
+msgid "Application menu"
+msgstr "Меню приложений"
+
+msgid "Choose what opens in Overview with a second upward swipe or the All Apps button."
+msgstr "Выберите, что открывать в обзоре вторым свайпом вверх или кнопкой «Все приложения»."
+
+msgid "Kara dock"
+msgstr "Док Kara"
+
+msgid "GNOME app grid"
+msgstr "Сетка приложений GNOME"
